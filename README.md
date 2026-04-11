@@ -1,27 +1,29 @@
-<div align="center" width="50">
+<div align="center">
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
-</div>
 
-<h1 align="center">Hey 👋, I'm Mohamed Terkawy</h1>
-<h3 align="center">Front-End Developer | Computer Science Student 💻</h3>
+<h1>Hey 👋, I'm Mohamed Terkawy</h1>
+<h3>Front-End Developer | Computer Science Student 💻</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Egypt-blue?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Education-Computer%20Science-orange?style=flat-square&logo=googlescholar&logoColor=white" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-ahmed-716b88356/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-  
-  <a href="https://www.facebook.com/profile.php?id=YOUR_FB_ID">
+  <a href="https://www.facebook.com/YOUR_FB_ID">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
   </a>
-
   <a href="mailto:mohamedterkawy39@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-
-  <a href="https://wa.me/201276041518">
+  <a href="https://wa.me/201220877415">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
   </a>
 </p>
+</div>
 
 ---
 

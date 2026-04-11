@@ -81,15 +81,6 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 </p>
 
 ---
----
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=radical" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=radical" width="48%"/>
-
-</div>
 
 ### ⚡ Fun Fact
 

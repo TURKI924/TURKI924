@@ -52,11 +52,11 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=TURKI924&show_icons=true&theme=radical" />
 
   <br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924&layout=compact&theme=radical" />
 
 </div>
 

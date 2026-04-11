@@ -1,7 +1,5 @@
 <div align="center" width="50">
-
 <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
-
 </div>
 
 <h1 align="center">Hey 👋, I'm Mohamed Terkawy</h1>
@@ -11,7 +9,6 @@
   <a href="https://www.linkedin.com/in/mohamed-ahmed-716b88356/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-
   <a href="mailto:mohamedterkawy39@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -31,11 +28,9 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 ### 🚀 What I'm Doing
 
 <p align="center">
-
 🔭 Improving my Front-End skills  
 🌱 Learning <b>TypeScript & Advanced React</b>  
 🎯 Goal: Become a Professional Software Engineer  
-
 </p>
 
 ---
@@ -50,34 +45,32 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 
 ### 📊 GitHub Stats
 
-<div align="center">
+### 📊 GitHub Stats
 
-  <img src="https://github-readme-stats.vercel.app/api?username=TURKI924&show_icons=true&theme=radical" />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=TURKI924&show_icons=true&theme=radical" alt="GitHub Stats" />
+  
+  <br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TURKI924&theme=radical" alt="GitHub Streak" />
 
   <br/>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924&layout=compact&theme=radical" />
-
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924&layout=compact&theme=radical" alt="Top Languages" />
 </div>
 
 ---
 
 <div>
-  
   <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="140"/>
-
 </div>
-
----
 
 ### 🛠️ Projects
 
 <p align="center">
-
-🔹 <a href="#">Project 1</a>  
-🔹 <a href="#">Project 2</a>  
-🔹 <a href="#">Project 3</a>  
-
+🔹 <a href="https://github.com/TURKI924/Aura-Dashboard">Aura Dashboard</a>  
+🔹 <a href="https://github.com/TURKI924/Stylish-Bistro">Stylish Bistro</a>  
+🔹 <a href="https://github.com/TURKI924/Cortex-Grid">Cortex Grid AI</a>  
 </p>
 
 ---

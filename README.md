@@ -2,7 +2,7 @@
 <h3 align="center">Front-End Developer | Computer Science Student 💻</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/">
+  <a href="www.linkedin.com/in/mohamed-ahmed-716b88356">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:YOUR-EMAIL@gmail.com">

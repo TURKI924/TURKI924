@@ -1,3 +1,9 @@
+<div align="center" width="50">
+
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+
+</div>
+
 <h1 align="center">Hey 👋, I'm Mohamed Terkawy</h1>
 <h3 align="center">Front-End Developer | Computer Science Student 💻</h3>
 
@@ -12,8 +18,6 @@
 </p>
 
 ---
-
-<img align="right" alt="coding" width="300" src="https://raw.githubusercontent.com/rahul-jha98/rahul-jha98/main/techstack.gif"/>
 
 ### 👨‍💻 About Me
 
@@ -39,20 +43,30 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 ### 🛠️ Tech Stack
 
 <p align="center">
-  
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,figma" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,figma" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
 
-<p align="center">
+<div align="center">
+
   <img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=radical" />
+
   <br/>
+
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=radical" />
-</p>
+
+</div>
+
+---
+
+<div>
+  
+  <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="140"/>
+
+</div>
 
 ---
 
@@ -67,6 +81,15 @@ I enjoy turning ideas into real interactive experiences using clean and scalable
 </p>
 
 ---
+---
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=radical" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&theme=radical" width="48%"/>
+
+</div>
 
 ### ⚡ Fun Fact
 

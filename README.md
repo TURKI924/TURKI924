@@ -1,98 +1,81 @@
-<div align="center">
-<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
+# 👋 Hey, I'm Mohamed Terkawy
 
-<h1>Hey 👋, I'm Mohamed Terkawy</h1>
-<h3>Front-End Developer | Computer Science Student 💻</h3>
+### AI Student | Aspiring Data Analyst
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Location-Egypt-blue?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Education-Computer%20Science-orange?style=flat-square&logo=googlescholar&logoColor=white" />
-</p>
+**Computer & Data Science Student | Qena University**
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mohamed-ahmed-716b88356/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/YOUR_FB_ID">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="mailto:mohamedterkawy39@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://wa.me/201220877415">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-</p>
-</div>
+I'm passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions.
+
+Currently focusing on Data Analysis, Business Intelligence, and Machine Learning fundamentals.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
-<p align="center">
-I’m a passionate <b>Front-End Developer</b> who loves building modern, responsive, and user-friendly websites 🌐<br/>
-I enjoy turning ideas into real interactive experiences using clean and scalable code 💡
-</p>
-
----
-
-### 🚀 What I'm Doing
-
-<p align="center">
-🔭 Improving my Front-End skills  
-🌱 Learning <b>TypeScript & Advanced React</b>  
-🎯 Goal: Become a Professional Software Engineer  
-</p>
+- 🎓 Computer & Data Science Student at Qena University.
+- 📊 Interested in Data Analysis and Business Intelligence.
+- 🐍 Working with Python, Pandas, and NumPy for data analysis.
+- 🗄️ Learning SQL and database management.
+- 📈 Building interactive dashboards using Power BI.
+- 🌱 Continuously improving my analytical and problem-solving skills.
 
 ---
 
-### 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,git,figma" />
-</p>
+**Programming & Data Analysis**
 
----
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp](https://skillicons.dev/icons?i=python,cpp)" /> \</p>
 
-### 📊 GitHub Stats
+**Data Analysis & Visualization**
 
+\<p>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" /> \</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=TURKI924&show_icons=true&theme=radical" alt="GitHub Stats" />
-  
-  <br/>
+**Databases & Tools**
 
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TURKI924&theme=radical" alt="GitHub Streak" />
-
-  <br/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" />
+&#x20; \<img src="[https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
+\</p>
 
 ---
 
-<div>
-  <img align="right" src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="140"/>
-</div>
+## 📊 GitHub Statistics
 
-### 🛠️ Projects
+\<div align="center">
 
-<p align="center">
-🔹 <a href="https://github.com/TURKI924/Aura-Dashboard">Aura Dashboard</a>  
-🔹 <a href="https://github.com/TURKI924/Stylish-Bistro">Stylish Bistro</a>  
-🔹 <a href="https://github.com/TURKI924/Cortex-Grid">Cortex Grid AI</a>  
-</p>
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=TURKI924&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=TURKI924\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=TURKI924\&layout=compact\&theme=github_dark\&hide_border=true)" />
+
+\</div>
 
 ---
 
-### ⚡ Fun Fact
+## 🚀 Featured Projects
 
-<p align="center">
-I love turning UI designs into real websites 😎🔥
-</p>
+*I’m currently organizing my GitHub repositories and preparing my latest Data Analytics projects to showcase here.*
 
 ---
 
-<p align="center">
-⭐ Don't forget to check my repositories and give them a star!
-</p>
+## 📫 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/mohamed-terkawy-716b88356/](https://www.linkedin.com/in/mohamed-terkawy-716b88356/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:mohamedterkawy39\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://turki924.github.io/MyPortfolio-/](https://turki924.github.io/MyPortfolio-/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge\&logo=githubpages\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<div align="center">
+
+**"Turning Data into Insights, and Insights into Decisions."**
+
+\</div>
